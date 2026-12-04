@@ -1,7 +1,7 @@
 class JcCli < Formula
   desc "JumpCloud CLI"
   homepage "https://github.com/TheJumpCloud/jc-cli"
-  version "1.47.2"
+  version "1.47.3"
   license "MIT"
 
   livecheck do
@@ -12,22 +12,22 @@ class JcCli < Formula
   on_macos do
     on_arm do
       url "https://github.com/TheJumpCloud/jc-cli/releases/download/#{version}/jc-darwin-arm64.tar.gz"
-      sha256 "09447d8ec2c2de7b75c1c2bb32e5106316e903f4d69a5c0c87a94edabb6bc9d4"
+      sha256 "21e990263a6d1b5a583fc6aca5b5422997d00e460107227b74a6dc87f6c0c2e9"
     end
     on_intel do
       url "https://github.com/TheJumpCloud/jc-cli/releases/download/#{version}/jc-darwin-amd64.tar.gz"
-      sha256 "8a3c6b30a9e8f6010464bfb4dd7196ad19496b4ce161be630f9219dd10aed40b"
+      sha256 "10295901f162e250b587124d8706df8a8d56ad49248fadf43cc7e7a27253469f"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/TheJumpCloud/jc-cli/releases/download/#{version}/jc-linux-arm64.tar.gz"
-      sha256 "c0ddb0cdb2a385531f4a83a20b7e2d9b5533baae399830093dd51e008cfec509"
+      sha256 "d86bface4505d2113e76a1ddb72280277c6b582f4770f4bec062ea9a2baeab9a"
     end
     on_intel do
       url "https://github.com/TheJumpCloud/jc-cli/releases/download/#{version}/jc-linux-amd64.tar.gz"
-      sha256 "a4e8bfec4a318f55dc5dcd0a6257bb61f25876366d6e1b909b346a95298ad7d5"
+      sha256 "8c523b65084e50574355d659f6529a6e70ba701b0258a576389a4c91c8dc02b3"
     end
   end
 
